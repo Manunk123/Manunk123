@@ -1,5 +1,7 @@
 # 💫 About Me:
--> I am currently working on Vintage Software development pvt ltd. <br>-> I am looking collaborate in <br>*Open-source web automation frameworks<br>*Selenium + TestNG projects<br>*REST Assured API testing tools<br>*Manual Testing (Functional, Integration, Regrssion Testing)SDLC &STLC.<br><br>->I am looking for help with <br>*Improving my Java automation framework structure<br>*Setting up CI/CD pipelines (Jenkins, GitHub Actions)<br>*Learning advanced REST Assured or Postman automation<br><br>->I am currently learning <br>*Advanced Selenium concepts and design patterns<br>*API testing using Rest Assured<br>*Java Collections & Streams<br>*Git and GitHub<br><br>->Fun fact <br>*  I am not able to print System.out.println but now i print more than this  😂
+-> I am currently working on a Selenium UI changes and maintain dynamic Xpath. 
+🧪 I’m currently working on API Postman. 
+🚀 I’m currently working on improving my TestNG . <br>-> I am looking collaborate in <br>*Open-source web automation frameworks<br>*Selenium + TestNG projects<br>*REST Assured API testing tools<br>*Manual Testing (Functional, Integration, Regrssion Testing)SDLC &STLC.<br><br>->I am looking for help with <br>*Improving my Java automation framework structure<br>*Setting up CI/CD pipelines (Jenkins, GitHub Actions)<br>*Learning advanced REST Assured or Postman automation<br><br>->I am currently learning <br>*Advanced Selenium concepts and design patterns<br>*API testing using Rest Assured<br>*Java Collections & Streams<br>*Git and GitHub<br><br>->Fun fact <br>*  I am not able to print System.out.println but now i print more than this  😂
 
 
 ## 🌐 Socials:
